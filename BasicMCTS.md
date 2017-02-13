@@ -8,18 +8,18 @@ The simplest Monte Carlo Tree Search method. To use:
 * Once the AI is done and you have retrieved the next state from 'next' call reset() to reset the AI
 
 # Constructors:
-| Name|Description|
-| ------------- |:-------------|
-|BasicMCTS()| Constructs an AI using the Basic MCTS algorithm and the default settings|
-|BasicMCTS(string file)| Constructs an AI using the Basic MCTS algorithm and the settings file provided|
+| Name|Description|Exceptions|
+| ------------- |:-------------|:-------------|
+|BasicMCTS()| Constructs an AI using the Basic MCTS algorithm and the default settings|Throws System.IO.FileNotFile if the Default Settings File is missing (usually because the user has moved it). Throws System.Xml.XmlException is the XML is malformed, again usually only if the user has tampered with it.|
+|BasicMCTS(string file)| Constructs an AI using the Basic MCTS algorithm and the settings file provided|Throws System.IO.FileNotFile if the supplied File is missing. Throws System.Xml.XmlException is the supplied XML is malformed.
 |BasicMCTS (double _thinkingTime, float _exploreWeight, int _maxRollout)| Constructs an AI using the Basic MCTS algorithm and the settings provided|
 
 # Methods:
 
-|Return Type|Name|Description|
-| ------------- | ------------- |:-------------|
-|void|run(AIState initalState)| Starts the AI with a supplied starting state.|
-|void|reset()| Used once the next move have been retrieved to reset the AI ready for the next iteration|
+|Return Type|Name|Description|Exceptions|
+| ------------- | ------------- |:-------------|:-------------|
+|void|run(AIState initalState)| Starts the AI with a supplied starting state.||
+|void|reset()| Used once the next move have been retrieved to reset the AI ready for the next iteration||
 
 # Fields:
 
