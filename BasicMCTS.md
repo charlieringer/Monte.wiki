@@ -10,8 +10,8 @@
 
 |Return Type|Name|Description|
 | ------------- | ------------- |:-------------|
-|void|run(AIState initalState)| Constructs an AI using the Basic MCTS algorithm using the settings file provided|
-|void|reset()| Constructs an AI using the Basic MCTS algorithm using the settings provided|
+|void|run(AIState initalState)| Starts the AI with a supplied starting state.|
+|void|reset()| Used once the next move have been retrieved to reset the AI ready for the next iteration|
 
 # Fields:
 
