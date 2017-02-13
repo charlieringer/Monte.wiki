@@ -10,8 +10,8 @@ The simplest Monte Carlo Tree Search method. To use:
 # Constructors:
 | Name|Description|Exceptions|
 | ------------- |:-------------|:-------------|
-|BasicMCTS()| Constructs an AI using the Basic MCTS algorithm and the default settings|Throws **System.IO.FileNotFile** if the Default Settings File is missing (usually because the user has moved it). Throws **System.Xml.XmlException** is the XML is malformed, again usually only if the user has tampered with it.|
-|BasicMCTS(string file)| Constructs an AI using the Basic MCTS algorithm and the settings file provided|Throws **System.IO.FileNotFile** if the supplied File is missing. Throws **System.Xml.XmlException** is the supplied XML is malformed.
+|BasicMCTS()| Constructs an AI using the Basic MCTS algorithm and the default settings|**System.IO.FileNotFile:** if DeafualtSettings.xml is missing (because it's been moved). **System.Xml.XmlException:** if the XML is malformed (due to being tampered with).|
+|BasicMCTS(string file)| Constructs an AI using the Basic MCTS algorithm and the settings file provided|**System.IO.FileNotFile:** if the supplied File is missing.**System.Xml.XmlException::** if the supplied XML is malformed.
 |BasicMCTS (double _thinkingTime, float _exploreWeight, int _maxRollout)| Constructs an AI using the Basic MCTS algorithm and the settings provided|
 
 # Methods:
