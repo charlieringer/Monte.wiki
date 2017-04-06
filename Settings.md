@@ -20,6 +20,11 @@ Settings control a variety of parameters both in training and for run time agent
 |double|DrawScore|This is how much value (where 1 = a win and 0 = a loss) you wish to play on a draw result.|
 
 # PruningSettings
+
+<PruningSettings 
+		PruneWorsePercent="0.33">	
+	</PruningSettings>
+
 | Type | Name|Description|
 | ------------- |:-------------|:-------------|
 |double| PruneWorsePercent|The percentage of moves you wish to prune.|
