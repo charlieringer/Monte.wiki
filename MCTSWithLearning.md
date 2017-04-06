@@ -12,7 +12,7 @@ A Monte Carlo Tree Search method with used a supplied Model to guide rollouts (a
 | ------------- |:-------------|
 | MCTSWithLearning(Model _model)| Constructs an AI using the supplied model and the default settings|
 | MCTSWithLearning(Model _model, String settingsFile)| Constructs an AI using the supplied model and the settings file|
-| MCTSWithLearning (int _numbSimulations, double _exploreWeight, int _maxRollout, Model _model, double _drawScore): base(_numbSimulations, _exploreWeight, _maxRollout, _drawScore)| Constructs an AI using the settings and model provided|
+| MCTSWithLearning (int _numbSimulations, double _exploreWeight, int _maxRollout, Model _model, double _drawScore)| Constructs an AI using the settings and model provided|
 
 # Methods:
 |Return Type|Name|Description|
