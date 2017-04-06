@@ -19,13 +19,13 @@ Settings control a variety of parameters both in training and for run time agent
 |int|MaxRollout|During the rollout phase this puts a hard limit of the number of turns that can be take. It's recommend to set this to the average length of a max (or max length for games with a finite length).|
 |double|DrawScore|This is how much value (where 1 = a win and 0 = a loss) you wish to play on a draw result.|
 
+# PruningSettings
+| Type | Name|Description|
+| ------------- |:-------------|:-------------|
+|double| PruneWorsePercent|The percentage of moves you wish to prune.|
 <?xml version="1.0" encoding="UTF-8"?>
 <Settings>
 	
-
-	<PruningSettings 
-		PruneWorsePercent="0.33">	
-	</PruningSettings>
 	
 	<DeepLearningSettings 
 		Alpha="0.01" 
