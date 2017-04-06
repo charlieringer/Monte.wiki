@@ -9,7 +9,7 @@ The simplest Monte Carlo Tree Search method. To use:
 
 # Constructors:
 | Name|Description|
-| ------------- |:-------------|:-------------|
+| ------------- |:-------------|
 |BasicMCTS()| Constructs an AI using the Basic MCTS algorithm and the default settings|
 |BasicMCTS(string file)| Constructs an AI using the Basic MCTS algorithm and the settings file provided|
 |BasicMCTS (double _thinkingTime, double _exploreWeight, int _maxRollout)| Constructs an AI using the Basic MCTS algorithm and the settings provided|
