@@ -1,4 +1,4 @@
-#Descripton:
+# Descripton:
 The simplest Monte Carlo Tree Search method. To use:
 * Create a class which inherits from AI State.
 * Construct this using one of the supplied constructors. 
