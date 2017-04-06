@@ -2,17 +2,23 @@
 Settings control a variety of parameters both in training and for run time agents. To use you can simply copy the DefaultSettings.xml file and change the settings accordingly. 
 
 # MCTSSettings
+<MCTSSettings 
+    NumberOfSimulations="1000" 
+    ExploreWeight="1.45" 
+    MaxRollout="64" 
+    DrawScore="0.5">
+</MCTSSettings>
 
-
+| Type | Name|Description|
+| ------------- |:-------------|:-------------|
+| int|NumberOfSimulations|This controls the number of simulations an MCTS Agent will carry out. The higher the better the result but the longer it will take to run.|
+|double|ExploreWeight|This is how much weight you wish to put on exploring new move over retesting moves you have already tried.|
+|int|MaxRollout|During the rollout phase this puts a hard limit of the number of turns that can be take. It's recommend to set this to the average length of a max (or max length for games with a finite length).|
+|double|DrawScore|This is how much value (where 1 = a win and 0 = a loss) you wish to play on a draw result.|
 
 <?xml version="1.0" encoding="UTF-8"?>
 <Settings>
-	<MCTSSettings 
-		NumberOfSimulations="1000" 
-		ExploreWeight="1.45" 
-		MaxRollout="64" 
-		DrawScore="0.5">
-	</MCTSSettings>
+	
 
 	<PruningSettings 
 		PruneWorsePercent="0.33">	
