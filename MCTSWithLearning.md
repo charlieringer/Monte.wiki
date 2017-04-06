@@ -1,6 +1,7 @@
 # Description:
-The simplest Monte Carlo Tree Search method. To use:
+A Monte Carlo Tree Search method with used a supplied Model to guide rollouts (and, therefore, improve perfomance). To use:
 * Create a class which inherits from AI State.
+* Train a model and construct it (see Model for more infomation).
 * Construct this using one of the supplied constructors. 
 * When you are ready to calculate the next move pass the current state into run()
 * The AI will run on a sperate thread so keep checking back to see if the 'done' flag is true. (The AI runs on a separate thread to decouple it from your code.)
