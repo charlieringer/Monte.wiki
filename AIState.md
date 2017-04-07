@@ -15,7 +15,7 @@ To use you must define a class which inherits from AIState and implements two fu
 
 |Return Type|Name|Description|
 | ------------- | ------------- |:-------------|
-|abstract List<AIState>|generateChildren ()| Needs to create a list of all child states, set children to it and also return the list. |
+|abstract List&ltAIState&gt|generateChildren ()| Needs to create a list of all child states, set children to it and also return the list. |
 |abstract int|getWinner ()| Must return -1 if the game is ongoing, 0 if player 0 has won, 1 if player 1 has won and 2 if the game is a draw.|
 
 # Fields:
@@ -24,7 +24,7 @@ To use you must define a class which inherits from AIState and implements two fu
 |int| playerIndex | The player whose turn it is (should be 0 or 1 only).|
 |int|depth| How far ahead from an initial state the state is|
 |AIState|parent| The state that preceded this move|
-|List<AIState>|children| All possible states from this state|
+|List&ltAIState&gt|children| All possible states from this state|
 |int[]|stateRep|This is an int[] representation of the game state. Treat this like a save game, you must be able to write a game state to this and read it back + have not 2 states have the same stateRep. A 0 in the stateRep should mean empty and each pieces needs it's own int from 1-number of pieces. These need to be sequential although the ordering does not matter.|
 
 # Sample Code:
