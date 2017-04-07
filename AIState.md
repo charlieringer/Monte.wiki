@@ -28,6 +28,13 @@ To use you must define a class which inherits from AIState and implements two fu
 
         public override int getWinner()
         {
-        return -1;
+            //workout if player 0 wins...
+            if(player0Wins) return 0;
+            //workout if player 1 wins...
+            if(player1Wins) return 1;
+            //workout if it was a draw...
+            if(draw) return 2;
+            //Otherwise game is still going...
+            return -1;
         }
     }
