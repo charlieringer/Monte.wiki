@@ -6,10 +6,10 @@ To use you must define a class which inherits from AIState and implements two fu
 # Constructors (call as base(params) from inside inherited class:
 | Name|Description|
 | ------------- |:-------------|
-|AIState(int pIndex, AIState _parent, int _depth)||
-|AIState(int pIndex, AIState _parent, int _depth, int[] _stateRep)||
-|AIState(int pIndex)||
-|AIState(int pIndex, int[] _stateRep)||
+|AIState(int pIndex, AIState _parent, int _depth)|Constructs an AI State base class with a player index, parent and depth |
+|AIState(int pIndex, AIState _parent, int _depth, int[] _stateRep)|Constructs an AI State base class with a player index, parent, depth and state rep|
+|AIState(int pIndex)|Constructs an AI State base class with a just a player index|
+|AIState(int pIndex, int[] _stateRep)|Constructs an AI State base class with a just a player index and stateRep|
 
 # Methods:
 
@@ -25,7 +25,7 @@ To use you must define a class which inherits from AIState and implements two fu
 |int|depth| How far ahead from an initial state the state is|
 |AIState|parent| The state that preceded this move|
 |List<AIState>|children| All possible states from this state|
-|int[]|stateRep||
+|int[]|stateRep|This is an int[] representation of the game state. Treat this like a save game, you must be able to write a game state to this and read it back + have not 2 states have the same stateRep. A 0 in the stateRep should mean empty and each pieces needs it's own int from 1-number of pieces. These need to be sequential although the ordering does not matter.|
 
 # Sample Code:
     public class SampleAIState : AIState
