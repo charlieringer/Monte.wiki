@@ -21,14 +21,11 @@ To use you must define a class which inherits from AIState and implements two fu
 # Fields:
 |Type|Name|Description|
 | ------------- | ------------- |:-------------|
-|bool|done| True if the AI has finished thinking, false otherwise|
-|bool|started| True if this AI iteration has started|
-|AIState|next| The next move, represented in an AI state. Null if the AI is thinking|
-
-
-
-
-
+|int| playerIndex | The player whose turn it is (should be 0 or 1 only).|
+|int|depth| How far ahead from an initial state the state is|
+|AIState|parent| The state that preceded this move|
+|List<AIState>|children| All possible states from this state|
+|int[]|stateRep||
 
 # Sample Code:
     public class SampleAIState : AIState
