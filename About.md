@@ -3,3 +3,6 @@ Monte is a Unity plug in to play abstract 2 player games. If you want it to, Mon
 
 # How do I use Monte?
 Check out the getting started page or download the sample Unity project. 
+
+#Why?
+Monte was developed as a BSc thesis work by me, studying at Goldsmiths' College, University of London.
