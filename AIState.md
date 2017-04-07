@@ -15,8 +15,8 @@ To use you must define a class which inherits from AIState and implements two fu
 
 |Return Type|Name|Description|
 | ------------- | ------------- |:-------------|
-|void|run(AIState initalState)| Starts the AI with a supplied starting state.|
-|void|reset()| Used once the next move have been retrieved to reset the AI ready for the next iteration|
+|abstract List<AIState>|generateChildren ()| Needs to create a list of all child states, set children to it and also return the list. |
+|abstract int|getWinner ()| Must return -1 if the game is ongoing, 0 if player 0 has won, 1 if player 1 has won and 2 if the game is a draw.|
 
 # Fields:
 |Type|Name|Description|
