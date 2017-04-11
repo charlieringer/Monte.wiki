@@ -21,7 +21,7 @@ To use you must define a class which inherits from AIState and implements two fu
 # Fields:
 |Type|Name|Description|
 | ------------- | ------------- |:-------------|
-|int| playerIndex | The player whose turn it is (should be 0 or 1 only).|
+|int| playerIndex | The player who caused this state e.g. the person who just moved. (Should be 0 or 1 only).|
 |int|depth| How far ahead from an initial state the state is|
 |AIState|parent| The state that preceded this move|
 |List&lt;AIState&gt;|children| All possible states from this state|
