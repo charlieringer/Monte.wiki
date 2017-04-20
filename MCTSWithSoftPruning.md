@@ -1,5 +1,5 @@
 # Description:
-A Monte Carlo Tree Search method with used a supplied Model to prune the search tree (and, therefore, improve perfomance). To use:
+A Monte Carlo Tree Search method with used a supplied Model to 'soft prune' the search tree (so bad moves will be de-prioritised for simulation). To use:
 * Create a class which inherits from AI State.
 * Train a model and construct it (see Model for more infomation).
 * Construct this using one of the supplied constructors. 
@@ -10,9 +10,9 @@ A Monte Carlo Tree Search method with used a supplied Model to prune the search 
 # Constructors:
 | Name|Description|
 | ------------- |:-------------|
-| MCTSWithPruning(Model _model)| Constructs an AI using the supplied model and the default settings|
-| MCTSWithPruning(Model _model, String settingsFile)| Constructs an AI using the supplied model and the settings file|
-| MCTSWithPruning (int _numbSimulations, double _exploreWeight, int _maxRollout, Model _model, double _pruningFactor, double _drawScore)| Constructs an AI using the settings and model provided|
+| MCTSWithSoftPruning(Model _model)| Constructs an AI using the supplied model and the default settings|
+| MCTSWithSoftPruning(Model _model, String settingsFile)| Constructs an AI using the supplied model and the settings file|
+| MCTSWithSoftPruning (int _numbSimulations, double _exploreWeight, int _maxRollout, Model _model, double _pruningFactor, double _drawScore)| Constructs an AI using the settings and model provided|
 
 # Methods:
 |Return Type|Name|Description|
