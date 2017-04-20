@@ -11,32 +11,14 @@
     public void runGame()
     {
 		//If it is not the human player's turn and the game is playing
-		if (!(currentPlayersTurn == playerIndx) && gamePlaying) {
-			//Turn on the AIThinking popup
-			AIThinking.SetActive(true);
-			//Check the AI
-			int result = if (!ai.started)
-		{
-			//Start it with the current state.
-			AIState currentState = new OCAIState((currentPlayersTurn+1)%2, null, 0, latestStateRep, lastMovePlayed, numbMovesPlayed);
-			ai.run(currentState);
-		}
-		//Otherwise if the AI is done 
-		else if (ai.done)
-		{
-			//Get the next state (after the AI has moved)
-			OCAIState nextAIState = (OCAIState)ai.next;
-			//Unpack the state 
-			latestAIState = nextAIState;
-			latestStateRep = nextAIState == null ? null : nextAIState.stateRep;
-			//Reset the AI
+		if (!playersTurn){
+                        //AIs turn
+			if (!ai.started) ai.run(currentState);
+		        if (ai.done){
+
+			currentState = ai.next;//Note: It is probably that you will need to cast this to the correct type
 			ai.reset();
-			//Switch which player is playing
-			currentPlayersTurn = (currentPlayersTurn + 1) % 2;
-			//Update the graphical rep of the board
-			updateBoard ();
-			//And increment the number of moves
-			numbMovesPlayed++;
+                        playersTurn = true;
 		}
 		//Return who the winner is
 		return latestAIState.getWinner();
@@ -57,8 +39,7 @@
 				//Game is over
 				gamePlaying = false;
 			}
-			//Otherwise turn the AI thinking pop up off (and wait for the player to make a move)
-		} else AIThinking.SetActive(false);
+		}
 	}
 
 
