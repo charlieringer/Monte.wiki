@@ -10,39 +10,20 @@
 
     public void runGame()
     {
-		//If it is not the human player's turn and the game is playing
-		if (!playersTurn){
-                        //AIs turn
-			if (!ai.started) ai.run(currentState);
-		        if (ai.done){
-
-			currentState = ai.next;//Note: It is probably that you will need to cast this to the correct type
-			ai.reset();
-                        playersTurn = true;
-		}
-		//Return who the winner is
-		return latestAIState.getWinner();
-			//If it is >= 0 the game is over
-			if (result >= 0) {
-				//If 2 then a draw
-				if (result == 2) {
-					winlose.text = "You drew!";
-				//If playerIndx then win
-				} else if (result == playerIndx) {
-					winlose.text = "You won!";
-				//Otherwise loss
-				} else {
-					winlose.text = "You lost!";
-				}
-				//Pop up the end game menu
-				EndGame.SetActive (true);
-				//Game is over
-				gamePlaying = false;
-			}
-		}
-	}
-
-
-
+        //If it is not the human player's turn and the game is playing
+        if (!playersTurn){
+            //AIs turn
+            if (!ai.started) ai.run(currentState);
+            if (ai.done){
+                  currentState = ai.next;//Note: You nay need to cast this to the correct type
+                  ai.reset();
+                  playersTurn = true;
+                  int result = latestAIState.getWinner(); 
+                  if (result == 2) { winlose.text = "You drew!"; //If 2 then a draw
+                  else if (result == playerIndx)winlose.text = "You won!"; //If playerIndx then win
+                  else winlose.text = "You lost!";
+            }
+        }
+   }
 # Unity Examples
 * If you would like to view a sample Unity project it can be found at https://github.com/cring002/MonteExamples
