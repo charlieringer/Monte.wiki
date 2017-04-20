@@ -7,10 +7,11 @@
 * Off you go!
 
 # Sample Game Loop
+The AI works on a separate thread so, when it is time for the AI to make a move, you just need to kick off the AI with the current state and keep checking back in on it each update loop to see how it is getting on. Then, once it is finished simply get the next state and your AIs move.
 
     public void runGame()
     {
-        //If it is not the human player's turn and the game is playing
+        //If it is not the human player's
         if (!playersTurn){
             //AIs turn
             if (!ai.started) ai.run(currentState);
