@@ -25,6 +25,6 @@ The AI works on a separate thread so, when it is time for the AI to make a move,
                   else winlose.text = "You lost!";
             }
         }
-   }
+    }
 # Unity Examples
 * If you would like to view a sample Unity project it can be found at https://github.com/cring002/MonteExamples
