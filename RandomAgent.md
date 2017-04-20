@@ -1,5 +1,5 @@
 # Description:
-A random AI which just selects a move at random, useful only as a bench mark for the other methods..
+A random AI which just selects a move at random, useful only as a bench mark for the other methods.To use.
 * Create a class which inherits from AI State.
 * Construct this using one of the supplied constructors. 
 * When you are ready to calculate the next move pass the current state into run()
