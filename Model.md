@@ -1,1 +1,16 @@
-Coming soon...
+# Description:
+
+# Constructors (call as base(params) from inside inherited class:
+| Name|Description|
+| ------------- |:-------------|
+|Model()|Constructs an empty model using the default settings.|
+|Model(string file)|If a settings file is passed in (anything that ends in .xml) it constructs an empty model using the supplied settings. If a .model file is passed in it it constructs a model using the weights in the file and the default settings |
+|Model(string modelfile, string settingsFile)|Constructs a model using the supplied settings and model file|
+
+# Methods:
+|Return Type|Name|Description|
+| ------------- | ------------- |:-------------|
+|int|train(int gamesPerEpisode, int episodes, StateCreator sc)| sc must be a function which return an AIState and this AIState should represent the beginning of a game. The a number of games a run per episode and a number of episodes run in order to train the network. Returns -1 if the training failed in someway and 1 if it was successful. |
+
+# The .model file
+When training is complete a .model file will created (named with the same time and date as it's creation). These .model files contain all of the weights that were trained and is then to reconstruct the network when it comes time to use the network to evaluate states during run time. 
