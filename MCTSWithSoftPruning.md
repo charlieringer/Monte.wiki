@@ -12,7 +12,7 @@ A Monte Carlo Tree Search method with used a supplied Model to 'soft prune' the 
 | ------------- |:-------------|
 | MCTSWithSoftPruning(Model _model)| Constructs an AI using the supplied model and the default settings|
 | MCTSWithSoftPruning(Model _model, String settingsFile)| Constructs an AI using the supplied model and the settings file|
-| MCTSWithSoftPruning (int _numbSimulations, double _exploreWeight, int _maxRollout, Model _model, double _pruningFactor, double _drawScore)| Constructs an AI using the settings and model provided|
+| MCTSWithSoftPruning (int _numbSimulations, double _exploreWeight, int _maxRollout, Model _model, double _softPruneWeight, double _drawScore)| Constructs an AI using the settings and model provided|
 
 # Methods:
 |Return Type|Name|Description|
