@@ -1,6 +1,6 @@
 # Description:
 
-# Constructors (call as base(params) from inside inherited class:
+# Constructors:
 | Name|Description|
 | ------------- |:-------------|
 |Model()|Constructs an empty model using the default settings.|
