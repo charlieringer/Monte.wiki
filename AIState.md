@@ -7,16 +7,23 @@ To use you must define a class which inherits from AIState and implements two fu
 | Name|Description|
 | ------------- |:-------------|
 |AIState(int pIndex, AIState _parent, int _depth)|Constructs an AI State base class with a player index, parent and depth |
-|AIState(int pIndex, AIState _parent, int _depth, int[] _stateRep)|Constructs an AI State base class with a player index, parent, depth and state rep|
-|AIState(int pIndex)|Constructs an AI State base class with a just a player index|
-|AIState(int pIndex, int[] _stateRep)|Constructs an AI State base class with a just a player index and stateRep|
+|AIState(int pIndex, AIState _parent, int _depth, int[] _stateRep, int _numbPieceTypes)|Constructs an AI State base class with a player index, parent, depth, state rep, and number of different pieces|
+|AIState()|Constructs an empty AI State base class|
 
-# Methods:
+# Abstract Methods:
 
 |Return Type|Name|Description|
 | ------------- | ------------- |:-------------|
 |abstract List&lt;AIState&gt;|generateChildren ()| Needs to create a list of all child states, set children to it and also return the list. |
 |abstract int|getWinner ()| Must return -1 if the game is ongoing, 0 if player 0 has won, 1 if player 1 has won and 2 if the game is a draw.|
+
+# Methods:
+
+|Return Type|Name|Description|
+| ------------- | ------------- |:-------------|
+|void|addWin ()| Adds a win to this AIState and a loss to it's parent etc.  |
+|void|addLoss ()| Adds a loss to this AIState and a win to it's parent etc.  |
+|void|addDraw (double value)| Adds a % of a win to this AIState and a % of a win to it's parent etc. Value = % that % (should be between 0-1) |
 
 # Fields:
 |Type|Name|Description|
