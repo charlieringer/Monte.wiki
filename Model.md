@@ -1,4 +1,10 @@
 # Description:
+The model is where a network is train in understand which game state are good and which are bad. To use is fairly straight forward. Create an empty model (using the default settings or your own). Then train it by setting a number of games per training episode, a number of episode and a function which creates an new AIState.
+
+    Model model = new Model("DefaultSettings.xml");
+    model.train(games_per_episode, episodes, () => new CustomAIState());
+
+Then, using the output .model file pass create an Model with that file and give it to the various AIAgents that require it. 
 
 # Constructors:
 | Name|Description|
