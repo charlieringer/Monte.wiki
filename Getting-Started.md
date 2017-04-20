@@ -7,6 +7,12 @@
 * Off you go!
 
 # Training Models
+Training a model requires only two lines of code:
+
+    Model model = new Model("Settings/DefaultSettings.xml");
+    model.train(games_per_episode, episodes, () => new CustomAIState());
+
+
 
 # Instantiating AI Agents
 Making an AI agent is easy. All you need is the settings file you want to use (or the raw settings if you don't want to use a file) and, if you are using an Agent that needs a model, a model file.
