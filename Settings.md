@@ -19,15 +19,19 @@ Governs various settings for all MCTS agents.
 |double|DrawScore|This is how much value (where 1 = a win and 0 = a loss) you wish to place on a draw result.|
 
 # PruningSettings
-Handles pruning settings (for MCTSWithPruning only).
+Handles pruning settings (for the MCTSWithPruning and MCTSWithSoftPruning agents).
 
     <PruningSettings 
-        PruneWorsePercent="0.33">	
+        PruneWorsePercent="0.33"
+        StopAt="10"
+        SoftPruneWeight="0.5">
     </PruningSettings>
 
 | Type | Name|Description|
 | ------------- |:-------------|:-------------|
 |double| PruneWorsePercent|The percentage of moves you wish to prune.|
+|int| StopAt |Defines the number of children which are too small to prune |
+|double| SoftPruneWeight |Accepts how much weight soft pruning is given in move selection.|
 
 # DeepLearningSettings
 Controls the settings when learning. 
