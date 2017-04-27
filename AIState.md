@@ -35,6 +35,7 @@ To use you must define a class which inherits from AIState and implements two fu
 |int[]|stateRep|This is an int[] representation of the game state. Treat this like a save game, you must be able to write a game state to this and read it back + have not 2 states have the same stateRep. A 0 in the stateRep should mean empty and each pieces needs it's own int from 1-number of pieces. These need to be sequential although the ordering does not matter.|
 
 # Sample Code:
+```C#
     public class SampleAIState : AIState
     {
         public SampleAIState()
@@ -71,3 +72,4 @@ To use you must define a class which inherits from AIState and implements two fu
             return -1;
         }
     }
+```
