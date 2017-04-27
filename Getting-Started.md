@@ -7,7 +7,7 @@
 * Off you go!
 
 # AIState
-The AIState is really the heart of Monte as it is how Monte is able to learn about the game and play moves. However, all games are different and so I need you implement an AIState (inheriting from mine) for your game. Check out the page for AIState to understand what this is about.
+The AIState is really the heart of Monte as it is how Monte is able to learn about the game and play moves. However, all games are different and so I need you to implement an AIState (inheriting from mine) for your game. Check out the page for AIState to understand what this is about.
 
 # Training Models
 Training a model requires only two lines of code:
