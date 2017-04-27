@@ -19,7 +19,7 @@ First you make an empty model, using the default settings and then you can train
 
 # Instantiating AI Agents
 Making an AI agent is easy. All you need is the settings file you want to use (or the raw settings if you don't want to use a file) and, if you are using an Agent that needs a model, a model file.
-
+```C#
         Model model = new Model("A_Model.model");
         string settings = "DeafaultSettings.xml";
         
@@ -28,6 +28,7 @@ Making an AI agent is easy. All you need is the settings file you want to use (o
         MCTSSimpleAgent simple1 = new MCTSSimpleAgent (500, 1.4, 64, 0.5);
         MCTSSimpleAgent simple2 = new MCTSSimpleAgent (settings);
         MCTSWithLearning learnt = new MCTSWithLearning(model, settings);
+```
 
 # Sample Game Loop
 The AI works on a separate thread so, when it is time for the AI to make a move, you just need to kick off the AI with the current state and keep checking back in on it each update loop to see how it is getting on. Then, once it is finished simply get the next state and your AIs move.
