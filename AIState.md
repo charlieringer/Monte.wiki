@@ -6,9 +6,7 @@ To use you must define a class which inherits from AIState and implements two fu
 # Constructors (call as base(params) from inside inherited class:
 | Name|Description|
 | ------------- |:-------------|
-|AIState(int pIndex, AIState _parent, int _depth)|Constructs an AI State base class with: - a player index
--parent
--depth |
+|AIState(int pIndex, AIState _parent, int _depth)|Constructs an AI State base class with: - a player index -parent -depth |
 |AIState(int pIndex, AIState _parent, int _depth, int[] _stateRep, int _numbPieceTypes)|Constructs an AI State base class with a player index, parent, depth, state rep, and number of different pieces|
 |AIState()|Constructs an empty AI State base class|
 
