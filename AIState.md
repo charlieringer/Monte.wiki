@@ -1,12 +1,14 @@
 # Description:
 An AIState represents a particular game state for use with any of the AI Agents or learning. Basically it is a state, represented by an int[] (although you may implement your own representation if not using learning) along with a parent (the state the game was previously in) and it's children (all possible state the game maybe in after the next move. 
 
-To use you must define a class which inherits from AIState and implements two functions, generateChildren() and getWinner().
+To use you must define a class which inherits from AIState and implements two functions, `generateChildren()` and `getWinner()`.
 
 # Constructors (call as base(params) from inside inherited class:
 | Name|Description|
 | ------------- |:-------------|
-|AIState(int pIndex, AIState _parent, int _depth)|Constructs an AI State base class with a player index, parent and depth |
+|AIState(int pIndex, AIState _parent, int _depth)|Constructs an AI State base class with: - a player index
+-parent
+-depth |
 |AIState(int pIndex, AIState _parent, int _depth, int[] _stateRep, int _numbPieceTypes)|Constructs an AI State base class with a player index, parent, depth, state rep, and number of different pieces|
 |AIState()|Constructs an empty AI State base class|
 
