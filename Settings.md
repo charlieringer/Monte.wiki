@@ -3,13 +3,13 @@ Settings control a variety of parameters both in training and for run time agent
 
 # MCTSSettings
 Governs various settings for all MCTS agents.
-
-    <MCTSSettings 
-        NumberOfSimulations="1000" 
-        ExploreWeight="1.45" 
-        MaxRollout="64" 
-        DrawScore="0.5">
-    </MCTSSettings>
+```XML
+<MCTSSettings 
+    NumberOfSimulations="1000" 
+    ExploreWeight="1.45" 
+    MaxRollout="64" 
+    DrawScore="0.5">
+</MCTSSettings>
 
 | Type | Name|Description|
 | ------------- |:-------------|:-------------|
@@ -20,13 +20,13 @@ Governs various settings for all MCTS agents.
 
 # PruningSettings
 Handles pruning settings (for the MCTSWithPruning and MCTSWithSoftPruning agents).
-
-    <PruningSettings 
-        PruneWorsePercent="0.33"
-        StopAt="10"
-        SoftPruneWeight="0.5">
-    </PruningSettings>
-
+```XML
+<PruningSettings 
+    PruneWorsePercent="0.33"
+    StopAt="10"
+    SoftPruneWeight="0.5">
+</PruningSettings>
+```
 | Type | Name|Description|
 | ------------- |:-------------|:-------------|
 |double| PruneWorsePercent|The percentage of moves you wish to prune.|
@@ -35,16 +35,16 @@ Handles pruning settings (for the MCTSWithPruning and MCTSWithSoftPruning agents
 
 # DeepLearningSettings
 Controls the settings when learning. 
-	
-    <DeepLearningSettings 
-        Alpha="0.01" 
-        MaxForwardItters="64" 
-        NumbHiddenLayers="3" 
-        Normalisation="0.05" 
-        ConfidenceThreshold="0.8"
-        DrawScore="0.5">
-    </DeepLearningSettings>
-
+```XML	
+<DeepLearningSettings 
+    Alpha="0.01" 
+    MaxForwardItters="64" 
+    NumbHiddenLayers="3" 
+    Normalisation="0.05" 
+    ConfidenceThreshold="0.8"
+    DrawScore="0.5">
+</DeepLearningSettings>
+```
 | Type | Name|Description|
 | ------------- |:-------------|:-------------|
 |double|Alpha| Alpha is the learning rate. The smaller the learning rate the smaller the changes at each step which means it will train more slowly but also be less erratic.|
