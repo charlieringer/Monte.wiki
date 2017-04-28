@@ -10,6 +10,7 @@ Governs various settings for all MCTS agents.
     MaxRollout="64" 
     DrawScore="0.5">
 </MCTSSettings>
+```
 
 | Type | Name|Description|
 | ------------- |:-------------|:-------------|
