@@ -27,14 +27,16 @@ If you are not familiar with anonymous functions this is the same as doing this:
         {
           return new CustomAIState();
         }
-
-        Model model = new Model("DefaultSettings.xml");
-        model.train(games_per_episode, episodes, stateCreator);
+        
+        public void startTraining()
+        {
+            Model model = new Model("DefaultSettings.xml");
+            model.train(games_per_episode, episodes, stateCreator);
+        }
 ```
 
-
 # Instantiating AI Agents
-Making an AI agent is easy. All you need is the settings file you want to use (or the raw settings if you don't want to use a file) and, if you are using an Agent that needs a model, a model file.
+To make an AI Agent you need the settings file you want to use (or the raw values if you don't want to use a file) and, if you are using an Agent that needs a model, a model file. Here are some examples:
 ```C#
         Model model = new Model("A_Model.model");
         string settings = "DeafaultSettings.xml";
@@ -47,8 +49,8 @@ Making an AI agent is easy. All you need is the settings file you want to use (o
 ```
 
 # Sample Game Loop
-The AI works on a separate thread so, when it is time for the AI to make a move, you just need to kick off the AI with the current state and keep checking back in on it each update loop to see how it is getting on. Then, once it is finished simply get the next state and your AIs move.
-
+The AI works on a separate thread so, when it is time for the AI to make a move, you just need to kick off the AI with the current state and keep checking back in on it each update loop to see how it is getting on. Then, once it is finished simply get the next state (which represents the AIs move).
+```C#
     public void runGame()
     {
         //If it is not the human player's
@@ -66,5 +68,6 @@ The AI works on a separate thread so, when it is time for the AI to make a move,
             }
         }
     }
+```
 # Unity Examples
 * If you would like to view a sample Unity project it can be found at https://github.com/cring002/MonteExamples
