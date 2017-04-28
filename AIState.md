@@ -7,7 +7,7 @@ To use you must define a class which inherits from AIState and implements two fu
 | Name|Description|
 | ------------- |:-------------|
 |AIState(int pIndex, AIState _parent, int _depth)|Constructs an AI State base class with: <ul><li>A player index <li>A parent <li>A depth |
-|AIState(int pIndex, AIState _parent, int _depth, int[] _stateRep, int _numbPieceTypes)|Constructs an AI State base class with a player index, parent, depth, state rep, and number of different pieces|
+|AIState(int pIndex, AIState _parent, int _depth, int[] _stateRep, int _numbPieceTypes)|Constructs an AI State base class with <ul><li>A player index <li>A parent <li>A depth <li>A state rep <li>The number of different pieces<ul>|
 |AIState()|Constructs an empty AI State base class|
 
 # Abstract Methods:
