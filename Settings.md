@@ -70,9 +70,9 @@ Controls the settings when learning.
 		SoftPruneWeight="0.25">	
 	</PruningSettings>
 
-	<RolloutSettins
+	<RolloutSettings
 		Epsilon="0.2">
-	</RolloutSettins>
+	</RolloutSettings>
 	
 	<DeepLearningSettings 
 		Alpha="0.01" 
