@@ -42,40 +42,40 @@ Feel free to also implement your own constructors if you need to set up your sta
 
 # Sample Code:
 ```C#
-    public class SampleAIState : AIState
+public class SampleAIState : AIState
+{
+    public SampleAIState()
     {
-        public SampleAIState()
-        {
-            stateRep = new int[SIZE_OF_BOARD];
-            playerIndex = 0;
-            parent = null;
-            depth = 0;
-        }
-
-        public SampleAIState(int pIndex, AIState _parent, int _depth, int[] _stateRep) : base(pIndex, _parent, _depth, _stateRep){}
-
-        public override List<AIState> generateChildren()
-        {
-            List<AIState> children = new List<AIState> ();
-
-            /*
-            Work out which moves are possible and add them to children
-            */
-
-            this.children = children;
-            return children;
-        }
-
-        public override int getWinner()
-        {
-            //workout if player 0 wins...
-            if(player0Wins) return 0;
-            //workout if player 1 wins...
-            if(player1Wins) return 1;
-            //workout if it was a draw...
-            if(draw) return 2;
-            //Otherwise game is still going...
-            return -1;
-        }
+        stateRep = new int[SIZE_OF_BOARD];
+        playerIndex = 0;
+        parent = null;
+        depth = 0;
     }
+
+    public SampleAIState(int pIndex, AIState _parent, int _depth, int[] _stateRep) : base(pIndex, _parent, _depth, _stateRep){}
+
+    public override List<AIState> generateChildren()
+    {
+        List<AIState> children = new List<AIState> ();
+
+        /*
+        Work out which moves are possible and add them to children
+        */
+
+        this.children = children;
+        return children;
+    }
+
+    public override int getWinner()
+    {
+        //workout if player 0 wins...
+        if(player0Wins) return 0;
+        //workout if player 1 wins...
+        if(player1Wins) return 1;
+        //workout if it was a draw...
+        if(draw) return 2;
+        //Otherwise game is still going...
+        return -1;
+    }
+}
 ```
