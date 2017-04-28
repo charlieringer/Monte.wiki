@@ -3,6 +3,8 @@ An AIState represents a particular game state and is used with any of the AI Age
 
 To use you must define a class which inherits from AIState and implements two functions, `generateChildren()` and `getWinner()`.
 
+`getWinner()` should return 0 if player 0 has won, 1 if player 1 has won, 2 if there is a draw and -1 if the game is still ongoing.
+
 `generateChildren()` should calculate all the possible moves and create then, store them as the children as well as returning them. When constructing children use the `AIState(int pIndex, AIState _parent, int _depth, int[] _stateRep, int _numbPieceTypes)` constructor. The player index should be the player that the current AIState is not, it's parent should be the current AI State, it's depth should be incremented and the state rep etc. should represent the new board.
 
 Feel free to also implement your own constructors if you need to set up your states in a different way
