@@ -39,10 +39,10 @@ Controls how often the Rollout choses the best move
 <RolloutSettings
    Epsilon="0.2">
 </RolloutSettings>
+```
 | Type | Name|Description|
 | ------------- |:-------------|:-------------|
 |double| Epsilon|The percentage chance the rollout just chooses the best move.|
-```
 # DeepLearning Settings
 Controls the settings when learning. 
 ```XML	
