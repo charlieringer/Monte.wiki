@@ -3,8 +3,8 @@ A random AI which just selects a move at random, useful only as a bench mark for
 * Create a class which inherits from AI State.
 * Construct this using one of the supplied constructors. 
 * When you are ready to calculate the next move pass the current state into run()
-* The AI will run on a sperate thread so keep checking back to see if the 'done' flag is true. (The AI runs on a separate thread to decouple it from your code.)
-* Once the AI is done and you have retrieved the next state from 'next' call reset() to reset the AI.
+* The AI will run on a sperate thread so keep checking back to see if the `done` flag is true. (The AI runs on a separate thread to decouple it from your code.)
+* Once the AI is done and you have retrieved the next state from `next` call `reset()` to reset the AI.
 
 # Constructors:
 | Name|Description|
