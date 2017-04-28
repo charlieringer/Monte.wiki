@@ -52,3 +52,35 @@ Controls the settings when learning.
 |double|Normalisation||
 |double|ConfidenceThreshold|When training moves are selected based on their score (a move with a score of 1 will be selected 100% of the time, a move with the score of 0.5 will be selected 50% of the time etc.). This is a threshold which imposes an upper bound on this confidence so that the search space is explored more.|
 |double|DrawScore|This is how much value (where 1 = a win and 0 = a loss) you wish to place on a draw result.|
+
+#Full Settings:
+```XML
+<?xml version="1.0" encoding="UTF-8"?>
+<Settings>
+	<MCTSSettings 
+		Itterations="500" 
+		ExploreWeight="1.45" 
+		MaxRollout="64" 
+		DrawScore="0.5">
+	</MCTSSettings>
+
+	<PruningSettings 
+		PruneWorsePercent="0.33"
+		SoftPruneWeight="0.25">	
+	</PruningSettings>
+
+	<RolloutSettins
+		Epsilon="0.2">
+	</RolloutSettins>
+	
+	<DeepLearningSettings 
+		Alpha="0.01" 
+		MaxForwardItters="64" 
+		NumbHiddenLayers="3" 
+		Normalisation="0.05" 
+		ConfidenceThreshold="0.8"
+		DrawScore="0.5">
+	</DeepLearningSettings>
+</Settings>
+
+```
