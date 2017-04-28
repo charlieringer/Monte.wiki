@@ -17,7 +17,7 @@ Then, using the outputted .model file create an Model with that file and pass it
 # Methods:
 |Return Type|Name|Description|
 | ------------- | ------------- |:-------------|
-|int|train(int gamesPerEpisode, int episodes, StateCreator sc)| <ul><li>sc must be a function which return an AIState and this AIState should represent the beginning of a game. <li>gamesPerEpisode is the number of games run per episode <li> episodes is the number of episodes run in order to train the network.<\ul> Returns -1 if the training failed in someway and 1 if it was successful. |
+|int|train(int gamesPerEpisode, int episodes, StateCreator sc)| <ul><li>sc must be a function which return an AIState and this AIState should represent the beginning of a game. <li>gamesPerEpisode is the number of games run per episode <li> episodes is the number of episodes run in order to train the network.<\li><\ul> Returns -1 if the training failed in someway and 1 if it was successful. |
 
 # The .model file
 When training is complete a .model file will created (named with the same time and date as it's creation). These .model files contain all of the weights that were trained and is then to reconstruct the network when it comes time to use the network to evaluate states during run time. 
