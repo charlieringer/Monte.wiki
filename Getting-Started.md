@@ -10,10 +10,10 @@ The AIState is really the heart of Monte as it is how Monte is able to learn abo
 
 # Training Models
 Training a model can be done in two lines of code:
-
-    Model model = new Model("DefaultSettings.xml");
-    model.train(games_per_episode, episodes, () => new CustomAIState());
-
+```C#
+Model model = new Model("DefaultSettings.xml");
+model.train(games_per_episode, episodes, () => new CustomAIState());
+```
 * First you make an empty model, using a settings. 
 * Then set that model training
 
